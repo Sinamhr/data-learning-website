@@ -4,7 +4,7 @@ This repository contains the source code for the **Data Learning** companion web
 
 **Website:** https://data-learning.rossellaarcucci.com/
 
-The website is designed to support a review-style paper [Link to the paper: coming soon] by providing:
+The website is designed to support the published paper [A Practical Guide to Using Real-World Data in Artificial Intelligence Training](https://doi.org/10.1016/j.jocs.2026.103097) by providing:
 
 - a **guided wizard** for method recommendation,
 - structured pages on **model families**,

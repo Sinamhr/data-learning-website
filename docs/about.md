@@ -7,9 +7,11 @@ This website accompanies the folliwing paper and provides an interactive way to 
 
 ## Paper
 
-**A Practical Guide to Using Real-World Data in Artificial Intelligence Training**  
-[Link to the paper: coming soon]
-<!-- (https://example.com/paper-link) -->
+**A Practical Guide to Using Real-World Data in Artificial Intelligence Training**
+
+Published in *Journal of Computational Science* (2026).
+
+**DOI:** [10.1016/j.jocs.2026.103097](https://doi.org/10.1016/j.jocs.2026.103097)
 
 ## Abstract
 
